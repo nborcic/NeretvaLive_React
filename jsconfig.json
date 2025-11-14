@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "lib": ["ES2015", "DOM"],
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}

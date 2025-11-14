@@ -1,0 +1,23 @@
+{
+  "name": "neretvalive-react",
+  "version": "0.0.1",
+  "description": "Real-time weather for Croatia's Neretva River Delta",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^15.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0-beta.6",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^15.0.3",
+    "tailwindcss": "^4.0.0-beta.6"
+  }
+}
